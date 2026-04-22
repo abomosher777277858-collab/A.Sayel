@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عبدالوهاب صايل لبرمجة الهواتف</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* درجات ذهبية مستوحاة من الشعار */
+            --gold-light: #f9e27d;
+            --gold-main: #d4af37;
+            --gold-dark: #a67c00;
+            --primary-gradient: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+            --gold-gradient: linear-gradient(to bottom, var(--gold-light), var(--gold-main), var(--gold-dark));
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 50px 20px 90px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border-bottom: 5px solid var(--gold-main);
+            border-bottom-left-radius: 60px;
+            border-bottom-right-radius: 60px;
+        }
+
+        .logo-container img {
+            width: 220px;
+            height: auto;
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.6));
+            margin-bottom: 20px;
+            transition: 0.5s ease;
+        }
+        
+        .logo-container img:hover {
+            transform: scale(1.08);
+        }
+
+        header h1 { 
+            margin: 15px 0 5px; 
+            font-size: 3em; 
+            font-weight: 800; /* خط عريض جداً */
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 2px 4px 8px rgba(0,0,0,0.3);
+        }
+
+        header p { 
+            font-size: 1.4em; 
+            font-weight: 700;
+            color: #eee;
+            margin-top: 5px; 
+        }
+
+        .badge {
+            background: transparent;
+            border: 2px solid var(--gold-main);
+            color: var(--gold-light);
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 800;
+            margin-top: 20px;
+            display: inline-block;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .container { max-width: 950px; margin: -60px auto 50px; padding: 0 20px; }
+
+        .card {
+            background: white;
+            border-radius: 25px;
+            padding: 35px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+            margin-bottom: 30px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        h3 { 
+            color: #1a1a1a; 
+            font-weight: 800;
+            font-size: 1.6em;
+            border-right: 8px solid var(--gold-main);
+            padding-right: 15px;
+            margin-bottom: 25px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .service-item {
+            background: #fff;
+            padding: 20px;
+            border: 2px solid #f0f0f0;
+            border-radius: 15px;
+            font-weight: 800; /* خط عريض للخدمات */
+            font-size: 1.1em;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .service-item:hover { 
+            background: var(--gold-gradient);
+            color: #fff;
+            transform: translateY(-5px);
+            border-color: transparent;
+        }
+
+        .contact-info p { 
+            margin: 20px 0; 
+            font-size: 1.2em; 
+            font-weight: 700;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 35px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 800;
+            transition: all 0.3s ease;
+            color: white;
+            font-size: 1.1em;
+        }
+
+        .btn-whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); }
+        .btn-facebook { background: linear-gradient(135deg, #1877F2, #0D47A1); }
+        .btn-twitter { background: #000; }
+
+        .btn:hover { 
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .footer { 
+            text-align: center; 
+            padding: 40px; 
+            font-size: 1.1em; 
+            font-weight: 700;
+            color: #555;
+            background: #eee;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2em; }
+            .logo-container img { width: 160px; }
+            .btn { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="logo.jpg" alt="شعار عبدالوهاب صايل">
+    </div>
+    <h1>عبدالوهاب صايل</h1>
+    <p>خبير برمجة الهواتف الذكية والحلول التقنية</p>
+    <div class="badge">جودة العمل وسرعة الإنجاز هو ما يميزنا ✨</div>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>🚀 خدماتنا الاحترافية</h3>
+        <div class="services-grid">
+            <div class="service-item">🔓 فك شفرات الشبكات</div>
+            <div class="service-item">⚡ تفعيل 3G / 4G / voLTE</div>
+            <div class="service-item">🔑 تخطي حسابات FRP</div>
+            <div class="service-item">🌍 تعريب كافة الموديلات</div>
+            <div class="service-item">🔄 تحديث وترقية الأنظمة</div>
+            <div class="service-item">🔧 إصلاح أعطال البرمجيات</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>📍 الموقع والتواصل</h3>
+        <div class="contact-info">
+            <p><strong>🏠 العنوان:</strong> ريدة - مركز الوشيش - جوار فتحي المرح للصرافة - مقابل بوابة الأمن</p>
+            <p><strong>📞 هاتف:</strong> <span dir="ltr" style="color: var(--gold-dark);">777277858 - 714422011</span></p>
+            <p><strong>✉️ البريد:</strong> abomosher2012@gmail.com</p>
+        </div>
+        <div class="btn-group">
+            <a href="https://wa.me/967777277858" target="_blank" class="btn btn-whatsapp">واتساب مباشر</a>
+            <a href="http://www.facebook.com/abdulwahabsayel" target="_blank" class="btn btn-facebook">فيسبوك</a>
+            <a href="https://x.com/abomosher2012" target="_blank" class="btn btn-twitter">تويتر (X)</a>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    مركز عبدالوهاب صايل للبرمجة الذكية &copy; 2026
+</div>
+
+</body>
+</html>
